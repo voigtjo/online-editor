@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Online Editor</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+  <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/lib/codemirror.min.css'>
+  <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/theme/panda-syntax.css'>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./app.css">
+
+  
+</head>
+<body>
+
+<div class="header">
+    <div class="topnav headerCol">
+        <a href="#" id="showHTML">HTML</a>
+        <a href="#" id="showCSS">CSS</a>
+        <a href="#" id="showJS">JS</a>
+    </div>
+    <div class="topnav headerCol">
+      <a href="#" id="save">Save</a>
+      <a href="#" id="clear">Clear</a>
+      <div id="file"><a href="#" id="download">Download</a></div>
+  </div>
+</div>
+
+<div class="row">
+    <div class="column">   
+        <div class="editor" id="html"></div>
+        <div class="editor" id="css"></div>
+        <div class="editor" id="js"></div>
+    </div>
+    
+    <div class="column">
+      <iframe id="liveRoom" src=""></iframe>
+    </div>
+</div>
+
+<div class="footer">
+  <p>Editiere den HTML- und CSS-Code und schaue dir das Ergebnis an</p>
+</div>
+
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/lib/codemirror.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/mode/htmlmixed/htmlmixed.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/mode/css/css.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/mode/javascript/javascript.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/addon/edit/closetag.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/addon/edit/closebrackets.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/mode/xml/xml.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/codemirror@5.38.0/mode/jsx/jsx.js'></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script  src="./style.js"></script>
+<script  src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+$(document).ready(function(){
+    $('#html').show();
+    $('#css').hide();
+    $('#js').hide();
+    
+    $('#showHTML').click(function(){
+        $('#html').show();
+        $('#css').hide();
+        $('#js').hide();
+    })
+    $('#showCSS').click(function(){
+        $('#html').hide();
+        $('#css').show();
+        $('#js').hide();
+    })
+    $('#showJS').click(function(){
+        $('#html').hide();
+        $('#css').hide();
+    	$('#js').show();
+    })
+});
